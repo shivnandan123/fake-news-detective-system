@@ -23,8 +23,7 @@ It uses Natural Language Processing (NLP) techniques and a supervised learning m
   * `0` → Real News
   * `1` → Fake News
 
-📥 Dataset Download:
-👉 (PASTE YOUR GOOGLE DRIVE LINK HERE)
+
 
 ---
 
